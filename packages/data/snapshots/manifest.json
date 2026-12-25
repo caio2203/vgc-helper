@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-12.9192b72ce1",
-  "generatedAt": "2026-11-12T22:57:52.051Z",
+  "version": "2026-12-25.faa4145a22",
+  "generatedAt": "2026-12-25T14:57:00.535Z",
   "games": [
     { "id": "champions", "name": "Pokémon Champions", "mechanicsProfileId": "champions-2026" },
     { "id": "sv", "name": "Pokémon Scarlet & Violet", "mechanicsProfileId": "sv" }
@@ -919,5 +919,5 @@
     }
   ],
   "overridesApplied": [],
-  "warnings": ["G/sv-vgc: only 1864 battles in 2026-10"]
+  "warnings": ["M-C/champions-vgc: top-cut species not in the dex: heatran, regidrago, regieleki, dondozo, latias, tatsugiri, tatsugiridroopy, latios, flamigo, regirock, registeel, terrakion, virizion, zangoose, cobalion, kecleon", "G/sv-vgc: only 79 battles in 2026-11"]
 }
