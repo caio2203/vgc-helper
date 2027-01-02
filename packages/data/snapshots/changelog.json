@@ -2,6 +2,378 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "version": "2027-01-02.f474e58db3",
+      "previousVersion": "2026-11-12.9192b72ce1",
+      "generatedAt": "2027-01-02T14:41:39.493Z",
+      "changes": [
+        {
+          "kind": "usage",
+          "gameId": "champions",
+          "regulationId": "M-C",
+          "formatId": "champions-vgc",
+          "fromPeriod": "2026-10",
+          "toPeriod": "2026-12",
+          "battles": 112781,
+          "source": {
+            "name": "Smogon usage stats (gen9championsvgc2026regmc, 2026-12, rating 1630+)",
+            "url": "https://www.smogon.com/stats/2026-12/chaos/gen9championsvgc2026regmc-1630.json",
+            "retrievedAt": "2027-01-02T14:41:39.493Z"
+          },
+          "entries": [
+            {
+              "species": { "id": "garchomp", "name": "Garchomp" },
+              "from": 0.1954,
+              "to": 0.152
+            },
+            {
+              "species": { "id": "whimsicott", "name": "Whimsicott" },
+              "from": 0.1158,
+              "to": 0.1508
+            },
+            {
+              "species": { "id": "raichumegay", "name": "Raichu-Mega-Y" },
+              "from": 0.1396,
+              "to": 0.172
+            },
+            {
+              "species": { "id": "sinistcha", "name": "Sinistcha" },
+              "from": 0.076,
+              "to": 0.1056
+            },
+            {
+              "species": { "id": "garchompmegaz", "name": "Garchomp-Mega-Z" },
+              "from": 0.118,
+              "to": 0.089
+            },
+            {
+              "species": { "id": "kommoo", "name": "Kommo-o" },
+              "from": 0.0714,
+              "to": 0.0427
+            },
+            {
+              "species": { "id": "raichumegax", "name": "Raichu-Mega-X" },
+              "from": 0.0551,
+              "to": 0.0279
+            },
+            {
+              "species": { "id": "politoed", "name": "Politoed" },
+              "from": 0.0731,
+              "to": 0.0978
+            },
+            {
+              "species": { "id": "golisopodmega", "name": "Golisopod-Mega" },
+              "from": 0.1116,
+              "to": 0.0878
+            },
+            {
+              "species": { "id": "dragonitemega", "name": "Dragonite-Mega" },
+              "from": 0.0544,
+              "to": 0.0317
+            },
+            {
+              "species": { "id": "swampertmega", "name": "Swampert-Mega" },
+              "from": 0.0408,
+              "to": 0.0632
+            },
+            {
+              "species": { "id": "tyranitar", "name": "Tyranitar" },
+              "from": 0.0185,
+              "to": 0.0409
+            },
+            {
+              "species": { "id": "froslassmega", "name": "Froslass-Mega" },
+              "from": 0.0591,
+              "to": 0.0814
+            },
+            {
+              "species": { "id": "incineroar", "name": "Incineroar" },
+              "from": 0.3183,
+              "to": 0.34
+            },
+            {
+              "species": { "id": "lycanroc", "name": "Lycanroc" },
+              "from": 0.0058,
+              "to": 0.027
+            }
+          ]
+        },
+        {
+          "kind": "usage",
+          "gameId": "champions",
+          "regulationId": "M-C",
+          "formatId": "champions-singles",
+          "fromPeriod": "2026-10",
+          "toPeriod": "2026-12",
+          "battles": 2523,
+          "source": {
+            "name": "Smogon usage stats (gen9championsbssregmc, 2026-12, rating 1630+)",
+            "url": "https://www.smogon.com/stats/2026-12/chaos/gen9championsbssregmc-1630.json",
+            "retrievedAt": "2027-01-02T14:41:39.493Z"
+          },
+          "entries": [
+            {
+              "species": { "id": "hippowdon", "name": "Hippowdon" },
+              "from": 0.2716,
+              "to": 0.1218
+            },
+            {
+              "species": { "id": "slowkinggalar", "name": "Slowking-Galar" },
+              "from": 0.0166,
+              "to": 0.1591
+            },
+            {
+              "species": { "id": "dragonitemega", "name": "Dragonite-Mega" },
+              "from": 0.1006,
+              "to": 0.2336
+            },
+            {
+              "species": { "id": "heracrossmega", "name": "Heracross-Mega" },
+              "from": 0.0056,
+              "to": 0.1341
+            },
+            {
+              "species": { "id": "basculegion", "name": "Basculegion" },
+              "from": 0.148,
+              "to": 0.2762
+            },
+            {
+              "species": { "id": "archaludon", "name": "Archaludon" },
+              "from": 0.2919,
+              "to": 0.4184
+            },
+            {
+              "species": { "id": "primarina", "name": "Primarina" },
+              "from": 0.3406,
+              "to": 0.2202
+            },
+            {
+              "species": { "id": "gholdengo", "name": "Gholdengo" },
+              "from": 0.2926,
+              "to": 0.2019
+            },
+            {
+              "species": { "id": "indeedee", "name": "Indeedee" },
+              "from": 0.1291,
+              "to": 0.0404
+            },
+            {
+              "species": { "id": "cinderace", "name": "Cinderace" },
+              "from": 0.05,
+              "to": 0.1344
+            },
+            {
+              "species": { "id": "salamencemega", "name": "Salamence-Mega" },
+              "from": 0.2111,
+              "to": 0.2893
+            },
+            {
+              "species": { "id": "araquanid", "name": "Araquanid" },
+              "from": 0.0053,
+              "to": 0.0799
+            },
+            {
+              "species": { "id": "mimikyu", "name": "Mimikyu" },
+              "from": 0.1912,
+              "to": 0.2651
+            },
+            {
+              "species": { "id": "blastoisemega", "name": "Blastoise-Mega" },
+              "from": 0.0779,
+              "to": 0.0128
+            },
+            {
+              "species": { "id": "excadrill", "name": "Excadrill" },
+              "from": 0.0158,
+              "to": 0.0806
+            }
+          ]
+        },
+        {
+          "kind": "usage",
+          "gameId": "sv",
+          "regulationId": "G",
+          "formatId": "sv-vgc",
+          "fromPeriod": "2026-10",
+          "toPeriod": "2026-11",
+          "battles": 79,
+          "source": {
+            "name": "Smogon usage stats (gen9vgc2024regg, 2026-11, rating 1630+)",
+            "url": "https://www.smogon.com/stats/2026-11/chaos/gen9vgc2024regg-1630.json",
+            "retrievedAt": "2027-01-02T14:41:39.493Z"
+          },
+          "entries": [
+            {
+              "species": { "id": "calyrexshadow", "name": "Calyrex-Shadow" },
+              "from": 0.1262,
+              "to": 0.4183
+            },
+            {
+              "species": { "id": "ragingbolt", "name": "Raging Bolt" },
+              "from": 0.2977,
+              "to": 0.5822
+            },
+            {
+              "species": { "id": "incineroar", "name": "Incineroar" },
+              "from": 0.3482,
+              "to": 0.6261
+            },
+            {
+              "species": { "id": "heatran", "name": "Heatran" },
+              "from": 0.0679,
+              "to": 0.3424
+            },
+            {
+              "species": { "id": "urshifu", "name": "Urshifu" },
+              "from": 0.2222,
+              "to": 0.4619
+            },
+            {
+              "species": { "id": "miraidon", "name": "Miraidon" },
+              "from": 0.2756,
+              "to": 0.0407
+            },
+            {
+              "species": { "id": "koraidon", "name": "Koraidon" },
+              "from": 0.1664,
+              "to": 0.3894
+            },
+            {
+              "species": { "id": "flamigo", "name": "Flamigo" },
+              "from": 0.0095,
+              "to": 0.186
+            },
+            {
+              "species": { "id": "chiyu", "name": "Chi-Yu" },
+              "from": 0.1531,
+              "to": 0.0117
+            },
+            {
+              "species": { "id": "calyrexice", "name": "Calyrex-Ice" },
+              "from": 0.1507,
+              "to": 0.0214
+            },
+            {
+              "species": { "id": "ironhands", "name": "Iron Hands" },
+              "from": 0.1556,
+              "to": 0.0407
+            },
+            {
+              "species": { "id": "sneasler", "name": "Sneasler" },
+              "from": 0.107,
+              "to": null
+            },
+            {
+              "species": { "id": "zamazentacrowned", "name": "Zamazenta-Crowned" },
+              "from": 0.1019,
+              "to": null
+            },
+            {
+              "species": { "id": "whimsicott", "name": "Whimsicott" },
+              "from": 0.136,
+              "to": 0.04
+            },
+            {
+              "species": { "id": "amoonguss", "name": "Amoonguss" },
+              "from": 0.1509,
+              "to": 0.057
+            }
+          ]
+        },
+        {
+          "kind": "usage",
+          "gameId": "sv",
+          "regulationId": "OU",
+          "formatId": "sv-ou",
+          "fromPeriod": "2026-10",
+          "toPeriod": "2026-12",
+          "battles": 409986,
+          "source": {
+            "name": "Smogon usage stats (gen9ou, 2026-12, rating 1695+)",
+            "url": "https://www.smogon.com/stats/2026-12/chaos/gen9ou-1695.json",
+            "retrievedAt": "2027-01-02T14:41:39.493Z"
+          },
+          "entries": [
+            {
+              "species": { "id": "gholdengo", "name": "Gholdengo" },
+              "from": 0.2697,
+              "to": 0.3128
+            },
+            {
+              "species": { "id": "kingambit", "name": "Kingambit" },
+              "from": 0.2688,
+              "to": 0.2291
+            },
+            {
+              "species": { "id": "irontreads", "name": "Iron Treads" },
+              "from": 0.1337,
+              "to": 0.1004
+            },
+            {
+              "species": { "id": "ragingbolt", "name": "Raging Bolt" },
+              "from": 0.1856,
+              "to": 0.1535
+            },
+            {
+              "species": { "id": "dragonite", "name": "Dragonite" },
+              "from": 0.195,
+              "to": 0.2209
+            },
+            {
+              "species": { "id": "roaringmoon", "name": "Roaring Moon" },
+              "from": 0.0239,
+              "to": null
+            },
+            {
+              "species": { "id": "hatterene", "name": "Hatterene" },
+              "from": 0.1249,
+              "to": 0.1011
+            },
+            {
+              "species": { "id": "ironvaliant", "name": "Iron Valiant" },
+              "from": 0.1856,
+              "to": 0.165
+            },
+            {
+              "species": { "id": "clefable", "name": "Clefable" },
+              "from": 0.0636,
+              "to": 0.0838
+            },
+            {
+              "species": { "id": "kyurem", "name": "Kyurem" },
+              "from": 0.1449,
+              "to": 0.1651
+            },
+            {
+              "species": { "id": "tinglu", "name": "Ting-Lu" },
+              "from": 0.1102,
+              "to": 0.1302
+            },
+            {
+              "species": { "id": "pelipper", "name": "Pelipper" },
+              "from": 0.0402,
+              "to": 0.0245
+            },
+            {
+              "species": { "id": "hoopaunbound", "name": "Hoopa-Unbound" },
+              "from": 0.0355,
+              "to": 0.0242
+            },
+            {
+              "species": { "id": "toxapex", "name": "Toxapex" },
+              "from": 0.0248,
+              "to": 0.0356
+            },
+            {
+              "species": { "id": "sinistcha", "name": "Sinistcha" },
+              "from": 0.0373,
+              "to": 0.0278
+            }
+          ]
+        }
+      ],
+      "warnings": ["M-C/champions-vgc: top-cut species not in the dex: heatran, regidrago, regieleki, dondozo, latias, tatsugiri, latios, tatsugiridroopy, flamigo, regirock, registeel, terrakion, virizion, zangoose, cobalion, kecleon, regice", "M-C/champions-singles: only 2523 battles in 2026-12", "G/sv-vgc: only 79 battles in 2026-11"]
+    },
+    {
       "version": "2026-11-12.9192b72ce1",
       "previousVersion": "2026-11-12.b41ea314d2",
       "generatedAt": "2026-11-12T22:57:52.051Z",
